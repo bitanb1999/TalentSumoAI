@@ -17,6 +17,8 @@ from pages.graphs import (
     GESTURE_DURATION_THRESHOLD_ID,
 )
 from pages.table import (
+import utils.transport
+import utils.session
     GAZE_COUNT_VS_SCORE,
     AUDIO_COUNT_VS_SCORE,
     SMILE_COUNT_VS_SCORE,
